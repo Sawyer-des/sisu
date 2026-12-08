@@ -8,7 +8,7 @@ const hex=b=>Array.from(b,x=>x.toString(16).padStart(2,'0')).join('');
 const bytes=s=>Uint8Array.from(s.match(/../g)||[],x=>parseInt(x,16));
 const random=n=>hex(crypto.getRandomValues(new Uint8Array(n)));
 const digest=async s=>hex(new Uint8Array(await crypto.subtle.digest('SHA-256',enc.encode(s))));
-export const emptyState=()=>({schemaVersion:1,studySessions:[],progress:{},stars:[],overrides:{},custom:[],hidden:[],history:{},settings:{goal:20,size:'all',direction:'fi-en',strict:true}});
+export const emptyState=()=>({schemaVersion:1,grammar:{version:1,progress:{},sessions:[],activeId:null},studySessions:[],progress:{},stars:[],overrides:{},custom:[],hidden:[],history:{},settings:{goal:20,size:'all',direction:'fi-en',strict:true}});
 function fail(status,message){return Object.assign(new Error(message),{status})}
 function json(data,status=200,extra={}){return new Response(JSON.stringify(data),{status,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff',...extra}})}
 function cookieName(env){return env.DEV_MODE?'sisu_dev':'__Host-sisu'}
@@ -45,6 +45,21 @@ async function identity(request,env){
 async function snapshot(db,user){const row=await db.prepare('SELECT state_json,revision FROM account_state WHERE user_id=?').bind(user.id).first();return {user:{id:user.id,username:user.username,canEditVocabulary:canEditVocabulary(user)},state:row?JSON.parse(row.state_json):emptyState(),revision:row?.revision||0}}
 async function signIn(env,user,request){const token=random(32);await env.DB.prepare('DELETE FROM sessions WHERE expires_at<=?').bind(Date.now()).run();await env.DB.prepare('INSERT INTO sessions (token_hash,user_id,expires_at) VALUES (?,?,?)').bind(await digest(token),user.id,Date.now()+SESSION_MS).run();const data=await snapshot(env.DB,user);if(request.headers.get('origin')===PAGES_ORIGIN)data.sessionToken=token;return json(data,200,{'Set-Cookie':sessionCookie(env,token)})}
 function validObject(o){return o&&typeof o==='object'&&!Array.isArray(o)}
+export function cleanGrammar(value){
+ const g=value??{version:1,progress:{},sessions:[],activeId:null};
+ if(!validObject(g)||g.version!==1||!validObject(g.progress)||Object.keys(g.progress).length>2000||!Array.isArray(g.sessions)||g.sessions.length>100||g.activeId!==null&&typeof g.activeId!=='string')throw fail(400,'Invalid saved grammar progress.');
+ const integer=n=>Number.isSafeInteger(n)&&n>=0,strings=(a,max)=>Array.isArray(a)&&a.length<=max&&a.every(x=>typeof x==='string'&&x.length<=200);
+ for(const [id,p] of Object.entries(g.progress)){
+  if(id.length>200||!validObject(p)||!integer(p.attempts)||!integer(p.correct)||p.correct>p.attempts||p.read!==undefined&&typeof p.read!=='boolean'||!validObject(p.items)||Object.keys(p.items).length>5000)throw fail(400,'Invalid grammar lesson progress.');
+  for(const [qid,item] of Object.entries(p.items))if(qid.length>200||!validObject(item)||!integer(item.seen)||!integer(item.right)||item.right>item.seen||typeof item.lastCorrect!=='boolean')throw fail(400,'Invalid grammar question progress.');
+ }
+ for(const s of g.sessions){
+  if(!validObject(s)||typeof s.id!=='string'||s.id.length>100||!['guided','write','choice','cards'].includes(s.mode)||!strings(s.lessonIds,2000)||!s.lessonIds.length||!strings(s.questionIds,15000)||!s.questionIds.length||new Set(s.questionIds).size!==s.questionIds.length||!integer(s.index)||s.index>=s.questionIds.length||!Array.isArray(s.answers)||s.answers.length>s.questionIds.length||typeof s.draft!=='string'||s.draft.length>5000||!Array.isArray(s.picked)||!Array.isArray(s.tokenOrder)||s.picked.some(x=>!integer(x))||s.tokenOrder.some(x=>!integer(x))||!strings(s.options,100)||!Number.isFinite(s.updatedAt)||s.feedback!==null&&!validObject(s.feedback))throw fail(400,'Invalid saved grammar set.');
+  const qids=new Set(s.questionIds),answered=new Set();for(const a of s.answers){if(!validObject(a)||!qids.has(a.qid)||answered.has(a.qid)||typeof a.given!=='string'||a.given.length>5000||typeof a.correct!=='boolean'||typeof a.skipped!=='boolean'||typeof a.hinted!=='boolean')throw fail(400,'Invalid saved grammar answer.');answered.add(a.qid)}
+ }
+ if(g.activeId&&!g.sessions.some(s=>s.id===g.activeId))throw fail(400,'The active grammar set is unavailable.');
+ return g;
+}
 export function cleanState(s){
  if(!validObject(s)||s.schemaVersion!==1||!validObject(s.progress)||!validObject(s.history)||!validObject(s.overrides)||!Array.isArray(s.stars)||!Array.isArray(s.hidden)||!Array.isArray(s.custom)||!validObject(s.settings))throw fail(400,'Invalid saved progress.');
  if(Object.keys(s.progress).length>15000||s.custom.length>10000||Object.keys(s.overrides).length>15000||s.stars.length>15000||s.hidden.length>15000)throw fail(400,'This collection exceeds the account storage limit.');
@@ -53,7 +68,7 @@ export function cleanState(s){
  for(const w of [...s.custom,...Object.values(s.overrides)])if(!validObject(w)||typeof w.id!=='string'||typeof w.fi!=='string'||w.fi.length>1000||typeof w.en!=='string'||w.en.length>4000)throw fail(400,'Invalid personal vocabulary.');
  if(!s.stars.every(x=>typeof x==='string')||!s.hidden.every(x=>typeof x==='string')||!Number.isFinite(s.settings.goal)||s.settings.goal<1||s.settings.goal>500)throw fail(400,'Invalid account settings.');
  const drafts=s.studySessions??[];if(!Array.isArray(drafts)||drafts.length>100||drafts.some(d=>!validObject(d)||typeof d.id!=='string'||d.id.length>100||typeof d.title!=='string'||d.title.length>1000||!['flash','learn','write','listen','match','test'].includes(d.mode)||typeof d.data!=='string'||d.data.length>500000||!Number.isFinite(d.updatedAt)||!Number.isInteger(d.index)||!Number.isInteger(d.total)))throw fail(400,'Invalid saved study sets.');for(const d of drafts){let parsed;try{parsed=JSON.parse(d.data)}catch{throw fail(400,'Invalid saved study set data.')}if(!validObject(parsed)||parsed.mode!==d.mode||!Array.isArray(parsed.words)||!parsed.words.length)throw fail(400,'Invalid saved study set data.');}
- return {schemaVersion:1,studySessions:drafts,progress:s.progress,history:s.history,overrides:s.overrides,custom:s.custom,stars:s.stars,hidden:s.hidden,settings:{...s.settings,direction:'fi-en',size:'all'},categoryRevision:Number(s.categoryRevision)||0};
+ return {schemaVersion:1,grammar:cleanGrammar(s.grammar),studySessions:drafts,progress:s.progress,history:s.history,overrides:s.overrides,custom:s.custom,stars:s.stars,hidden:s.hidden,settings:{...s.settings,direction:'fi-en',size:'all'},categoryRevision:Number(s.categoryRevision)||0};
 }
 async function handleAccountRequest(request,env){
  try{
@@ -76,7 +91,7 @@ async function handleAccountRequest(request,env){
   const user=await identity(request,env);if(!user)throw fail(401,'Please sign in to save your progress.');
   if(method==='POST'&&path==='/api/logout'){const data=await body(request);if(data.accountId!==user.id)throw fail(401,'The signed-in account changed. Reload this page.');await env.DB.prepare('DELETE FROM sessions WHERE token_hash=?').bind(await digest(cookieToken(request,env))).run();return json({ok:true},200,{'Set-Cookie':sessionCookie(env,'',0)})}
   if(method==='PUT'&&path==='/api/state'){
-   const data=await body(request);if(data.accountId!==user.id)throw fail(401,'The signed-in account changed. Reload this page.');const state=cleanState(data.state);if(!Object.hasOwn(data.state,'studySessions')){const previous=await snapshot(env.DB,user);state.studySessions=previous.state.studySessions||[]}if(!canEditVocabulary(user)){const current=await snapshot(env.DB,user);for(const field of ['overrides','custom','hidden'])if(canonical(state[field])!==canonical(current.state[field]))throw fail(403,'Only Sawyer can change vocabulary.');}if(!Number.isSafeInteger(data.revision)||data.revision<0)throw fail(400,'Invalid save version.');
+   const data=await body(request);if(data.accountId!==user.id)throw fail(401,'The signed-in account changed. Reload this page.');const state=cleanState(data.state);if(!Object.hasOwn(data.state,'studySessions')||!Object.hasOwn(data.state,'grammar')){const previous=await snapshot(env.DB,user);if(!Object.hasOwn(data.state,'studySessions'))state.studySessions=previous.state.studySessions||[];if(!Object.hasOwn(data.state,'grammar'))state.grammar=previous.state.grammar||{version:1,progress:{},sessions:[],activeId:null}}if(!canEditVocabulary(user)){const current=await snapshot(env.DB,user);for(const field of ['overrides','custom','hidden'])if(canonical(state[field])!==canonical(current.state[field]))throw fail(403,'Only Sawyer can change vocabulary.');}if(!Number.isSafeInteger(data.revision)||data.revision<0)throw fail(400,'Invalid save version.');
    const row=await env.DB.prepare('UPDATE account_state SET state_json=?,revision=revision+1 WHERE user_id=? AND revision=? RETURNING revision').bind(JSON.stringify(state),user.id,data.revision).first();
    if(!row)throw fail(409,'Your account changed in another tab or device. Download a backup of this tab, then reload to get the latest progress.');return json({revision:row.revision});
   }

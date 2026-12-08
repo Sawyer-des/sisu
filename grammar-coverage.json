@@ -1,0 +1,1638 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "book": 1,
+      "pages": 43,
+      "title": "Suomen Mestari 1 ALL GRAMMAR"
+    },
+    {
+      "book": 2,
+      "pages": 74,
+      "title": "Suomen Mestari 2 ALL GRAMMAR"
+    }
+  ],
+  "coverage": [
+    {
+      "book": 1,
+      "pdfPage": 1,
+      "bookPage": 66,
+      "headings": [
+        "Kaksi eri vokaalia",
+        "Genetiivi",
+        "Persoonapronominit: omistus"
+      ],
+      "lessonIds": [
+        "g1-vowel-sequences",
+        "g1-genitive-possession"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 2,
+      "bookPage": 67,
+      "headings": [
+        "K-p-t-vaihtelu: verbityyppi 1",
+        "Monikko t"
+      ],
+      "lessonIds": [
+        "g1-type1-gradation",
+        "g1-t-plural"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 3,
+      "bookPage": 95,
+      "headings": [
+        "Partitiivi",
+        "Persoonapronominit: partitiivi"
+      ],
+      "lessonIds": [
+        "g1-partitive-forms"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 4,
+      "bookPage": 96,
+      "headings": [
+        "Numero + partitiivi",
+        "Verbi + partitiivi",
+        "Minulla ei ole + partitiivi"
+      ],
+      "lessonIds": [
+        "g1-partitive-uses",
+        "g1-possession"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 5,
+      "bookPage": 97,
+      "headings": [
+        "Minulla on",
+        "Minulla ei ole",
+        "Puhekieli",
+        "Nälkä, jano, kiire, kuuma, kylmä"
+      ],
+      "lessonIds": [
+        "g1-possession"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 6,
+      "bookPage": 98,
+      "headings": [
+        "Genetiivi + kanssa",
+        "Pitää + sta/stä",
+        "Sanapaino"
+      ],
+      "lessonIds": [
+        "g1-stress-intonation",
+        "g1-with-before-after",
+        "g1-liking"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 7,
+      "bookPage": 123,
+      "headings": [
+        "Verbityypit 1, 2 ja 3",
+        "Tehdä ja nähdä"
+      ],
+      "lessonIds": [
+        "g1-type1-gradation",
+        "g1-verb-type-1",
+        "g1-verb-type-2",
+        "g1-verb-type-3"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 8,
+      "bookPage": 124,
+      "headings": [
+        "Verbityypit 4 ja 5",
+        "Negatiivinen lause: kaikki verbityypit"
+      ],
+      "lessonIds": [
+        "g1-present-negative",
+        "g1-verb-type-4",
+        "g1-verb-type-5"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 9,
+      "bookPage": 125,
+      "headings": [
+        "Verbi + verbi",
+        "Osata ja voida",
+        "Verbi + partitiivi",
+        "Genetiivi + jälkeen"
+      ],
+      "lessonIds": [
+        "g1-partitive-uses",
+        "g1-with-before-after",
+        "g1-verb-chains"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 10,
+      "bookPage": 154,
+      "headings": [
+        "Paikansijojen käyttö: sisällä, päällä, lähellä",
+        "Kaupungit ja vakiintuneet ilmaukset"
+      ],
+      "lessonIds": [
+        "g1-local-cases"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 11,
+      "bookPage": 155,
+      "headings": [
+        "Kuusi paikansijaa",
+        "Adjektiivin ja substantiivin kongruenssi"
+      ],
+      "lessonIds": [
+        "g1-local-cases"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 12,
+      "bookPage": 156,
+      "headings": [
+        "Illatiivi",
+        "Mennä + mihin",
+        "Käydä + missä",
+        "Huoneessa on / ei ole"
+      ],
+      "lessonIds": [
+        "g1-illative-visits",
+        "g1-existential"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 13,
+      "bookPage": 157,
+      "headings": [
+        "Demonstratiivipronominit",
+        "Käskymuoto: sinä-persoona"
+      ],
+      "lessonIds": [
+        "g1-demonstratives",
+        "g1-imperative-singular",
+        "g1-objects"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 14,
+      "bookPage": 192,
+      "headings": [
+        "Sanatyypit: yleiskuva"
+      ],
+      "lessonIds": [
+        "g1-regular-noun-stems",
+        "g1-noun-e",
+        "g1-noun-nen",
+        "g1-noun-i",
+        "g1-noun-si"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 15,
+      "bookPage": 193,
+      "headings": [
+        "Sanatyyppi e",
+        "Sanatyyppi nen"
+      ],
+      "lessonIds": [
+        "g1-noun-e",
+        "g1-noun-nen"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 16,
+      "bookPage": 194,
+      "headings": [
+        "Sanatyyppi i → i",
+        "Sanatyyppi i → e: kieli"
+      ],
+      "lessonIds": [
+        "g1-noun-i"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 17,
+      "bookPage": 195,
+      "headings": [
+        "Sanatyyppi i → e: järvi",
+        "Sanatyyppi si"
+      ],
+      "lessonIds": [
+        "g1-noun-i",
+        "g1-noun-si"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 18,
+      "bookPage": 196,
+      "headings": [
+        "K-p-t-vaihtelu: vahva vai heikko",
+        "Demonstratiivipronominien taivutus",
+        "Mikä-sanan taivutus"
+      ],
+      "lessonIds": [
+        "g1-noun-gradation",
+        "g1-demonstratives"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 19,
+      "bookPage": 197,
+      "headings": [
+        "On hauskaa + infinitiivi",
+        "Imperfekti: olla, tulla, mennä",
+        "Minulla oli"
+      ],
+      "lessonIds": [
+        "g1-impersonal-evaluation",
+        "g1-past-olla-tulla-menna"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 20,
+      "bookPage": 232,
+      "headings": [
+        "Ainesanat",
+        "Partitiivi ja lauseen informaatiorakenne",
+        "Predikatiivi"
+      ],
+      "lessonIds": [
+        "g1-mass-nouns"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 21,
+      "bookPage": 233,
+      "headings": [
+        "Järjestysluvut",
+        "Päiväys",
+        "Mielipide",
+        "Maistua ja näyttää + lta/ltä"
+      ],
+      "lessonIds": [
+        "g1-ordinals-dates",
+        "g1-opinions-senses"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 22,
+      "bookPage": 234,
+      "headings": [
+        "Postpositiot"
+      ],
+      "lessonIds": [
+        "g1-spatial-postpositions"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 23,
+      "bookPage": 263,
+      "headings": [
+        "Objekti: genetiivi, partitiivi ja t-monikko",
+        "Persoonapronominien totalisobjekti"
+      ],
+      "lessonIds": [
+        "g1-objects"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 24,
+      "bookPage": 264,
+      "headings": [
+        "Sanatyypit: laajennettu yleiskuva"
+      ],
+      "lessonIds": [
+        "g1-regular-noun-stems",
+        "g1-noun-e",
+        "g1-noun-nen",
+        "g1-noun-i",
+        "g1-noun-si",
+        "g1-noun-s"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 25,
+      "bookPage": 265,
+      "headings": [
+        "Sanatyyppi us/ys/os/ös/es"
+      ],
+      "lessonIds": [
+        "g1-noun-s"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 26,
+      "bookPage": 266,
+      "headings": [
+        "Ihminen: kenelle, kenellä, keneltä",
+        "Lainata, kysyä, pyytää, soittaa, sopia",
+        "K-p-t-vaihtelu: verbityypit 3 ja 4"
+      ],
+      "lessonIds": [
+        "g1-verb-type-3",
+        "g1-verb-type-4",
+        "g1-people-and-topics"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 27,
+      "bookPage": 267,
+      "headings": [
+        "Aihe + sta/stä",
+        "Persoonapronominien taivutus"
+      ],
+      "lessonIds": [
+        "g1-people-and-topics",
+        "g1-personal-case-system"
+      ],
+      "note": "Visually inspected. All grammar panels and highlighted exceptions are covered; examples and exercises are newly authored."
+    },
+    {
+      "book": 1,
+      "pdfPage": 28,
+      "bookPage": 310,
+      "headings": [
+        "Vokaalit ja kesto",
+        "Diftongit",
+        "Vokaaliyhtymät",
+        "Konsonantit ja kesto",
+        "Lainakonsonantit"
+      ],
+      "lessonIds": [
+        "g1-sound-length",
+        "g1-vowel-sequences",
+        "g1-ref-p28"
+      ],
+      "note": "Visually inspected. Summary topics expanded into their substantive lessons; original-book ordering retained."
+    },
+    {
+      "book": 1,
+      "pdfPage": 29,
+      "bookPage": 311,
+      "headings": [
+        "Sanapaino",
+        "Intonaatio",
+        "Vokaaliharmonia",
+        "Yhdyssanojen vokaaliharmonia"
+      ],
+      "lessonIds": [
+        "g1-vowel-harmony",
+        "g1-stress-intonation",
+        "g1-ref-p29"
+      ],
+      "note": "Visually inspected. Summary topics expanded into their substantive lessons; original-book ordering retained."
+    },
+    {
+      "book": 1,
+      "pdfPage": 30,
+      "bookPage": 312,
+      "headings": [
+        "K-p-t-vaihtelu nomineissa",
+        "Verbityypin 1 astevaihtelu",
+        "Verbityyppien 3 ja 4 astevaihtelu"
+      ],
+      "lessonIds": [
+        "g1-noun-gradation",
+        "g1-type1-gradation",
+        "g1-verb-type-3",
+        "g1-verb-type-4",
+        "g1-ref-p30"
+      ],
+      "note": "Visually inspected. Summary topics expanded into their substantive lessons; original-book ordering retained."
+    },
+    {
+      "book": 1,
+      "pdfPage": 31,
+      "bookPage": 313,
+      "headings": [
+        "Monikko t",
+        "Genetiivi n",
+        "Omistusliitteet"
+      ],
+      "lessonIds": [
+        "g1-genitive-possession",
+        "g1-t-plural",
+        "g1-ref-p31"
+      ],
+      "note": "Visually inspected. Summary topics expanded into their substantive lessons; original-book ordering retained."
+    },
+    {
+      "book": 1,
+      "pdfPage": 32,
+      "bookPage": 314,
+      "headings": [
+        "Partitiivin muodostus",
+        "Persoonapronominien partitiivi",
+        "Partitiivin käyttö",
+        "Ainesanat"
+      ],
+      "lessonIds": [
+        "g1-partitive-forms",
+        "g1-partitive-uses",
+        "g1-mass-nouns",
+        "g1-ref-p32"
+      ],
+      "note": "Visually inspected. Summary topics expanded into their substantive lessons; original-book ordering retained."
+    },
+    {
+      "book": 1,
+      "pdfPage": 33,
+      "bookPage": 315,
+      "headings": [
+        "Paikansijat",
+        "Adjektiivin ja substantiivin kongruenssi"
+      ],
+      "lessonIds": [
+        "g1-local-cases",
+        "g1-ref-p33"
+      ],
+      "note": "Visually inspected. Summary topics expanded into their substantive lessons; original-book ordering retained."
+    },
+    {
+      "book": 1,
+      "pdfPage": 34,
+      "bookPage": 316,
+      "headings": [
+        "Illatiivi",
+        "Ihminen: kenelle, kenellä, keneltä"
+      ],
+      "lessonIds": [
+        "g1-illative-visits",
+        "g1-people-and-topics",
+        "g1-ref-p34"
+      ],
+      "note": "Visually inspected. Summary topics expanded into their substantive lessons; original-book ordering retained."
+    },
+    {
+      "book": 1,
+      "pdfPage": 35,
+      "bookPage": 317,
+      "headings": [
+        "Persoonapronominit",
+        "Demonstratiivipronominit",
+        "Mikä ja kuka",
+        "Täällä, tuolla, siellä"
+      ],
+      "lessonIds": [
+        "g1-pronouns-olla",
+        "g1-partitive-forms",
+        "g1-demonstratives",
+        "g1-place-adverbs",
+        "g1-personal-case-system",
+        "g1-ref-p35"
+      ],
+      "note": "Visually inspected. Summary topics expanded into their substantive lessons; original-book ordering retained."
+    },
+    {
+      "book": 1,
+      "pdfPage": 36,
+      "bookPage": 318,
+      "headings": [
+        "Sanatyypit: e, nen, i → i, i → e, si, us/ys/os/ös/es"
+      ],
+      "lessonIds": [
+        "g1-noun-e",
+        "g1-noun-nen",
+        "g1-noun-i",
+        "g1-noun-si",
+        "g1-noun-s",
+        "g1-ref-p36"
+      ],
+      "note": "Visually inspected. Summary topics expanded into their substantive lessons; original-book ordering retained."
+    },
+    {
+      "book": 1,
+      "pdfPage": 37,
+      "bookPage": 319,
+      "headings": [
+        "Verbin persoonataivutus",
+        "Negatiivinen lause",
+        "Verbi + verbi",
+        "Osata ja voida",
+        "Käskymuoto"
+      ],
+      "lessonIds": [
+        "g1-pronouns-olla",
+        "g1-present-endings",
+        "g1-present-negative",
+        "g1-verb-chains",
+        "g1-imperative-singular",
+        "g1-objects",
+        "g1-ref-p37"
+      ],
+      "note": "Visually inspected. Summary topics expanded into their substantive lessons; original-book ordering retained."
+    },
+    {
+      "book": 1,
+      "pdfPage": 38,
+      "bookPage": 320,
+      "headings": [
+        "Verbityypit 1–5",
+        "Tehdä ja nähdä",
+        "Verbien astevaihtelu"
+      ],
+      "lessonIds": [
+        "g1-type1-gradation",
+        "g1-verb-type-1",
+        "g1-verb-type-2",
+        "g1-verb-type-3",
+        "g1-verb-type-4",
+        "g1-verb-type-5",
+        "g1-ref-p38"
+      ],
+      "note": "Visually inspected. Summary topics expanded into their substantive lessons; original-book ordering retained."
+    },
+    {
+      "book": 1,
+      "pdfPage": 39,
+      "bookPage": 321,
+      "headings": [
+        "Verbi + partitiivi",
+        "Aihe + sta/stä",
+        "Maistua ja näyttää",
+        "Kysyä ja pyytää",
+        "Mennä, käydä, ostaa, sopia"
+      ],
+      "lessonIds": [
+        "g1-partitive-uses",
+        "g1-illative-visits",
+        "g1-opinions-senses",
+        "g1-people-and-topics",
+        "g1-ref-p39"
+      ],
+      "note": "Visually inspected. Summary topics expanded into their substantive lessons; original-book ordering retained."
+    },
+    {
+      "book": 1,
+      "pdfPage": 40,
+      "bookPage": 322,
+      "headings": [
+        "Kysymyssanat",
+        "Sanajärjestys",
+        "Ko/kö-kysymys ja vastaus",
+        "Minulla on / ei ole",
+        "Huoneessa on / ei ole",
+        "On hauskaa"
+      ],
+      "lessonIds": [
+        "g1-questions",
+        "g1-possession",
+        "g1-existential",
+        "g1-impersonal-evaluation",
+        "g1-ref-p40"
+      ],
+      "note": "Visually inspected. Summary topics expanded into their substantive lessons; original-book ordering retained."
+    },
+    {
+      "book": 1,
+      "pdfPage": 41,
+      "bookPage": 323,
+      "headings": [
+        "Objekti",
+        "Persoonapronominien totalisobjekti",
+        "Postpositiot",
+        "Kanssa ja jälkeen",
+        "Ennen + partitiivi"
+      ],
+      "lessonIds": [
+        "g1-with-before-after",
+        "g1-spatial-postpositions",
+        "g1-objects",
+        "g1-ref-p41"
+      ],
+      "note": "Visually inspected. Summary topics expanded into their substantive lessons; original-book ordering retained."
+    },
+    {
+      "book": 1,
+      "pdfPage": 42,
+      "bookPage": 324,
+      "headings": [
+        "Kello",
+        "Monelta",
+        "Viikonpäivät",
+        "Vuorokausi",
+        "Toistuva aika"
+      ],
+      "lessonIds": [
+        "g1-calendar",
+        "g1-clock",
+        "g1-ref-p42"
+      ],
+      "note": "Visually inspected. Summary topics expanded into their substantive lessons; original-book ordering retained."
+    },
+    {
+      "book": 1,
+      "pdfPage": 43,
+      "bookPage": 325,
+      "headings": [
+        "Kuukaudet",
+        "Vuodenajat",
+        "Päiväys",
+        "Järjestysluvut"
+      ],
+      "lessonIds": [
+        "g1-calendar",
+        "g1-ordinals-dates",
+        "g1-ref-p43"
+      ],
+      "note": "Visually inspected. Summary topics expanded into their substantive lessons; original-book ordering retained."
+    },
+    {
+      "book": 2,
+      "pdfPage": 1,
+      "bookPage": 18,
+      "headings": [
+        "Imperfekti",
+        "Imperfekti: verbityyppi 2"
+      ],
+      "lessonIds": [
+        "g2-p1-past-type1",
+        "g2-p1-past-type2"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 2,
+      "bookPage": 19,
+      "headings": [
+        "Imperfekti: si"
+      ],
+      "lessonIds": [
+        "g2-p2-past-si"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 3,
+      "bookPage": 20,
+      "headings": [
+        "Sanatyypit"
+      ],
+      "lessonIds": [
+        "g2-p3-word-types"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 4,
+      "bookPage": 21,
+      "headings": [
+        "Sanatyypit"
+      ],
+      "lessonIds": [
+        "g2-p3-word-types"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 5,
+      "bookPage": 22,
+      "headings": [
+        "Mennään! / Me mennään"
+      ],
+      "lessonIds": [
+        "g2-p5-lets-spoken-we"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 6,
+      "bookPage": 54,
+      "headings": [
+        "K-p-t-vaihtelu: sanatyypit e, in ja as/äs"
+      ],
+      "lessonIds": [
+        "g2-p6-reverse-gradation"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 7,
+      "bookPage": 55,
+      "headings": [
+        "Minun täytyy..."
+      ],
+      "lessonIds": [
+        "g2-p7-necessity"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 8,
+      "bookPage": 56,
+      "headings": [
+        "Objektin käyttö ja muodot"
+      ],
+      "lessonIds": [
+        "g2-p8-object-case"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 9,
+      "bookPage": 57,
+      "headings": [
+        "Objektin käyttö ja muodot"
+      ],
+      "lessonIds": [
+        "g2-p8-object-case"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 10,
+      "bookPage": 91,
+      "headings": [
+        "Mennä + maan / olla + massa / tulla + masta"
+      ],
+      "lessonIds": [
+        "g2-p10-ma-infinitive"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 11,
+      "bookPage": 92,
+      "headings": [
+        "Transitiivi- ja intransitiiviverbit"
+      ],
+      "lessonIds": [
+        "g2-p11-transitivity"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 12,
+      "bookPage": 93,
+      "headings": [
+        "Transitiivi- ja intransitiiviverbit",
+        "Verbityyppi 6"
+      ],
+      "lessonIds": [
+        "g2-p11-transitivity",
+        "g2-p12-verb-type6"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 13,
+      "bookPage": 125,
+      "headings": [
+        "Verbi + minen = substantiivi"
+      ],
+      "lessonIds": [
+        "g2-p13-minen-nouns"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 14,
+      "bookPage": 126,
+      "headings": [
+        "Negatiivinen imperfekti"
+      ],
+      "lessonIds": [
+        "g2-p14-negative-past"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 15,
+      "bookPage": 127,
+      "headings": [
+        "Puhekieli: negatiivinen imperfekti",
+        "Miten tekee? -sti"
+      ],
+      "lessonIds": [
+        "g2-p15-spoken-negative-past",
+        "g2-p15-sti-adverbs"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 16,
+      "bookPage": 128,
+      "headings": [
+        "Verbi + rektio"
+      ],
+      "lessonIds": [
+        "g2-p16-verb-government"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 17,
+      "bookPage": 154,
+      "headings": [
+        "Perfekti"
+      ],
+      "lessonIds": [
+        "g2-p17-perfect"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 18,
+      "bookPage": 155,
+      "headings": [
+        "Imperfektin ja perfektin käyttö"
+      ],
+      "lessonIds": [
+        "g2-p18-past-or-perfect"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 19,
+      "bookPage": 156,
+      "headings": [
+        "Verbi + maan/mään",
+        "Joka"
+      ],
+      "lessonIds": [
+        "g2-p19-ma-complements",
+        "g2-p19-relative-joka"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 20,
+      "bookPage": 157,
+      "headings": [
+        "Joku / jokin / ei kukaan / ei mikään"
+      ],
+      "lessonIds": [
+        "g2-p20-indefinite-pronouns"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 21,
+      "bookPage": 158,
+      "headings": [
+        "Sanatyypit: ut/yt ja nut/nyt"
+      ],
+      "lessonIds": [
+        "g2-p21-ut-participle-nouns"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 22,
+      "bookPage": 159,
+      "headings": [
+        "Sanatyypit: ut/yt ja nut/nyt"
+      ],
+      "lessonIds": [
+        "g2-p21-ut-participle-nouns"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 23,
+      "bookPage": 188,
+      "headings": [
+        "Possessiivisuffiksit"
+      ],
+      "lessonIds": [
+        "g2-p23-possessive-suffixes"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 24,
+      "bookPage": 189,
+      "headings": [
+        "Pluskvamperfekti"
+      ],
+      "lessonIds": [
+        "g2-p24-pluperfect"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 25,
+      "bookPage": 190,
+      "headings": [
+        "Aikamuotojen käyttö"
+      ],
+      "lessonIds": [
+        "g2-p25-tense-timeline"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 26,
+      "bookPage": 191,
+      "headings": [
+        "Aikamuotojen käyttö",
+        "Aistiverbit + lta/ltä"
+      ],
+      "lessonIds": [
+        "g2-p25-tense-timeline",
+        "g2-p26-sense-verbs"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 27,
+      "bookPage": 192,
+      "headings": [
+        "Sanatyyppi Vus/Vys"
+      ],
+      "lessonIds": [
+        "g2-p27-vus-vys-nouns"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 28,
+      "bookPage": 193,
+      "headings": [
+        "Sanatyyppi Vus/Vys",
+        "K-p-t-vaihtelu: uku/yky, lki/rki"
+      ],
+      "lessonIds": [
+        "g2-p27-vus-vys-nouns",
+        "g2-p28-rare-gradation"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 29,
+      "bookPage": 226,
+      "headings": [
+        "Monikko: i"
+      ],
+      "lessonIds": [
+        "g2-p29-plural-case-system"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 30,
+      "bookPage": 227,
+      "headings": [
+        "Monikkovartalo"
+      ],
+      "lessonIds": [
+        "g2-p30-plural-stem-vowels"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 31,
+      "bookPage": 228,
+      "headings": [
+        "Pitkät sanat monikossa"
+      ],
+      "lessonIds": [
+        "g2-p31-long-plural-stems"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 32,
+      "bookPage": 229,
+      "headings": [
+        "S-MIHIN monikossa"
+      ],
+      "lessonIds": [
+        "g2-p32-plural-illative"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 33,
+      "bookPage": 230,
+      "headings": [
+        "Joka monikossa / nämä, nuo, ne"
+      ],
+      "lessonIds": [
+        "g2-p33-plural-pronouns"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 34,
+      "bookPage": 231,
+      "headings": [
+        "Verbi + rektio: opiskelu"
+      ],
+      "lessonIds": [
+        "g2-p34-learning-government"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 35,
+      "bookPage": 262,
+      "headings": [
+        "Monikon partitiivin käyttö"
+      ],
+      "lessonIds": [
+        "g2-p35-plural-partitive-use"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 36,
+      "bookPage": 263,
+      "headings": [
+        "Monikon genetiivin käyttö"
+      ],
+      "lessonIds": [
+        "g2-p36-plural-genitive-use"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 37,
+      "bookPage": 264,
+      "headings": [
+        "Monikon partitiivi"
+      ],
+      "lessonIds": [
+        "g2-p37-plural-partitive-formation"
+      ],
+      "note": "Visually checked against supplied grammar PDF; explanations and practice are newly authored."
+    },
+    {
+      "book": 2,
+      "pdfPage": 38,
+      "bookPage": 265,
+      "headings": [
+        "Monikon genetiivi"
+      ],
+      "lessonIds": [
+        "g2-p38-plural-genitive"
+      ],
+      "note": "Chapter8 instructional page; full lesson with assessment."
+    },
+    {
+      "book": 2,
+      "pdfPage": 39,
+      "bookPage": 266,
+      "headings": [
+        "X on millainen"
+      ],
+      "lessonIds": [
+        "g2-p39-predicate-adjectives"
+      ],
+      "note": "Chapter8 instructional page; full lesson with assessment."
+    },
+    {
+      "book": 2,
+      "pdfPage": 40,
+      "bookPage": 267,
+      "headings": [
+        "Adjektiivien vertailu"
+      ],
+      "lessonIds": [
+        "g2-p40-adjective-comparison"
+      ],
+      "note": "Chapter8 instructional page; full lesson with assessment."
+    },
+    {
+      "book": 2,
+      "pdfPage": 41,
+      "bookPage": 297,
+      "headings": [
+        "Sisällys",
+        "Vokaaliharmonia"
+      ],
+      "lessonIds": [
+        "g2-ref-p41-vowel-harmony"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: SM1 vowel harmony. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 42,
+      "bookPage": 298,
+      "headings": [
+        "K-p-t-vaihtelu",
+        "K-p-t-vaihtelu sanatyypeissä e, in, as/äs"
+      ],
+      "lessonIds": [
+        "g2-ref-p42-noun-gradation"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p6-reverse-gradation, g2-p29-plural-case-system, SM1 noun consonant gradation. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 43,
+      "bookPage": 299,
+      "headings": [
+        "K-p-t-vaihtelu: verbityyppi1",
+        "K-p-t-vaihtelu: verbityypit3,4,6",
+        "K-p-t-vaihtelu: uku/yky, lki/rki"
+      ],
+      "lessonIds": [
+        "g2-ref-p43-verb-gradation",
+        "g2-ref-p43-rare-consonant-changes"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p28-rare-gradation, g2-p12-verb-type6, SM1 verb gradation. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 44,
+      "bookPage": 300,
+      "headings": [
+        "Sanatyypit: i→i, si, i→e kieli, i→e järvi, nen, e"
+      ],
+      "lessonIds": [
+        "g2-ref-p44-word-types-i-nen-e"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p3-word-types, g2-p29-plural-case-system. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 45,
+      "bookPage": 301,
+      "headings": [
+        "Sanatyypit: in, as/äs/is, us/ys/os/ös/es, Vus/Vys, ut/yt, nut/nyt"
+      ],
+      "lessonIds": [
+        "g2-ref-p45-word-types-consonant-endings"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p3-word-types, g2-p21-ut-participle-nouns, g2-p27-vus-vys-nouns, g2-p29-plural-case-system. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 46,
+      "bookPage": 302,
+      "headings": [
+        "i-monikko: monikkovartalo"
+      ],
+      "lessonIds": [
+        "g2-ref-p46-plural-stems"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p30-plural-stem-vowels. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 47,
+      "bookPage": 303,
+      "headings": [
+        "Pitkät sanat monikossa"
+      ],
+      "lessonIds": [
+        "g2-ref-p47-long-word-plurals"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p31-long-plural-stems. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 48,
+      "bookPage": 304,
+      "headings": [
+        "Paikansijat"
+      ],
+      "lessonIds": [
+        "g2-ref-p48-local-cases"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p29-plural-case-system, SM1 local cases. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 49,
+      "bookPage": 305,
+      "headings": [
+        "Kenelle, kenellä, keneltä",
+        "S-MIHIN yksikkö",
+        "S-MIHIN monikko"
+      ],
+      "lessonIds": [
+        "g2-ref-p49-illative-and-people"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p32-plural-illative, SM1 people with L cases and singular illative. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 50,
+      "bookPage": 306,
+      "headings": [
+        "Partitiivi: yksikön käyttö",
+        "Partitiivi: monikon käyttö"
+      ],
+      "lessonIds": [
+        "g2-ref-p50-partitive-use"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p35-plural-partitive-use, g2-p39-predicate-adjectives, g2-p8-object-case, SM1 singular partitive. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 51,
+      "bookPage": 307,
+      "headings": [
+        "Partitiivi: yksikön muodostus",
+        "Partitiivi: monikon muodostus"
+      ],
+      "lessonIds": [
+        "g2-ref-p51-partitive-forms"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p37-plural-partitive-formation, SM1 singular partitive endings. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 52,
+      "bookPage": 308,
+      "headings": [
+        "Genetiivi: käyttö",
+        "Genetiivi: yksikön muodostus",
+        "Genetiivi: monikon muodostus"
+      ],
+      "lessonIds": [
+        "g2-ref-p52-genitive-recap"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p36-plural-genitive-use, g2-p38-plural-genitive, g2-p13-minen-nouns, SM1 singular genitive. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 53,
+      "bookPage": 309,
+      "headings": [
+        "Possessiivisuffiksit",
+        "Persoonapronominit"
+      ],
+      "lessonIds": [
+        "g2-ref-p53-possessive-and-personal-pronouns"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p23-possessive-suffixes, SM1 personal pronoun case forms. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 54,
+      "bookPage": 310,
+      "headings": [
+        "Demonstratiivipronominit",
+        "Kysymyssana mikä",
+        "Kysymyssana kuka",
+        "Joka"
+      ],
+      "lessonIds": [
+        "g2-ref-p54-demonstratives-questions-relative"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p19-relative-joka, g2-p33-plural-pronouns, SM1 demonstrative and question pronouns. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 55,
+      "bookPage": 311,
+      "headings": [
+        "Joku, jokin, ei mikään, ei kukaan"
+      ],
+      "lessonIds": [
+        "g2-ref-p55-indefinite-pronouns"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p20-indefinite-pronouns. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 56,
+      "bookPage": 312,
+      "headings": [
+        "Täällä–tuolla–siellä",
+        "Tässä–tuossa–siinä"
+      ],
+      "lessonIds": [
+        "g2-ref-p56-place-adverbs"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: SM1 location adverbs and demonstrative cases. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 57,
+      "bookPage": 313,
+      "headings": [
+        "Adjektiivien vertailu",
+        "Miten tekee? -sti (adverbit)"
+      ],
+      "lessonIds": [
+        "g2-ref-p57-comparison-and-adverbs"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p40-adjective-comparison, g2-p15-sti-adverbs. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 58,
+      "bookPage": 314,
+      "headings": [
+        "Verbin persoonataivutus, preesens",
+        "Negatiivinen lause"
+      ],
+      "lessonIds": [
+        "g2-ref-p58-present-and-negative"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: SM1 present tense and negation. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 59,
+      "bookPage": 315,
+      "headings": [
+        "Verbityypit1–6"
+      ],
+      "lessonIds": [
+        "g2-ref-p59-verb-types"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p12-verb-type6, SM1 verb types1–5. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 60,
+      "bookPage": 316,
+      "headings": [
+        "Imperfekti"
+      ],
+      "lessonIds": [
+        "g2-ref-p60-imperfect"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p1-past-type1, g2-p1-past-type2, g2-p2-past-si. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 61,
+      "bookPage": 317,
+      "headings": [
+        "Negatiivinen imperfekti"
+      ],
+      "lessonIds": [
+        "g2-ref-p61-negative-past"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p14-negative-past. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 62,
+      "bookPage": 318,
+      "headings": [
+        "Perfekti",
+        "Pluskvamperfekti"
+      ],
+      "lessonIds": [
+        "g2-ref-p62-perfect-pluperfect"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p17-perfect, g2-p24-pluperfect. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 63,
+      "bookPage": 319,
+      "headings": [
+        "Aikamuotojen käyttö"
+      ],
+      "lessonIds": [
+        "g2-ref-p63-tense-meaning"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p18-past-or-perfect, g2-p25-tense-timeline. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 64,
+      "bookPage": 320,
+      "headings": [
+        "Käskymuoto: sinä-persoona",
+        "Mennään!"
+      ],
+      "lessonIds": [
+        "g2-ref-p64-imperative-lets"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p5-lets-spoken-we, SM1 singular imperative. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 65,
+      "bookPage": 321,
+      "headings": [
+        "Verbi + verbi: maan/massa/masta"
+      ],
+      "lessonIds": [
+        "g2-ref-p65-ma-infinitive"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p10-ma-infinitive, g2-p19-ma-complements. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 66,
+      "bookPage": 322,
+      "headings": [
+        "minen-muoto"
+      ],
+      "lessonIds": [
+        "g2-ref-p66-minen"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p13-minen-nouns. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 67,
+      "bookPage": 323,
+      "headings": [
+        "Verbi + rektio A–O"
+      ],
+      "lessonIds": [
+        "g2-p67-location-and-social-relations",
+        "g2-ref-p67-government-partitive",
+        "g2-ref-p67-government-topics-perceptions",
+        "g2-ref-p67-government-locations-people",
+        "g2-ref-p67-government-verbal-complements",
+        "g2-ref-p67-help-advice-requests",
+        "g2-ref-p67-sensations-benefit-longing"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p16-verb-government, g2-p19-ma-complements, g2-p26-sense-verbs, g2-p34-learning-government, g2-p68-requests-benefit-longing, g2-p67-location-and-social-relations. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 68,
+      "bookPage": 324,
+      "headings": [
+        "Verbi + rektio O–Y"
+      ],
+      "lessonIds": [
+        "g2-p67-location-and-social-relations",
+        "g2-p68-requests-benefit-longing",
+        "g2-ref-p67-government-partitive",
+        "g2-ref-p67-government-topics-perceptions",
+        "g2-ref-p67-government-locations-people",
+        "g2-ref-p67-government-verbal-complements",
+        "g2-ref-p67-help-advice-requests",
+        "g2-ref-p67-sensations-benefit-longing"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p16-verb-government, g2-p19-ma-complements, g2-p26-sense-verbs, g2-p34-learning-government, g2-p68-requests-benefit-longing, g2-p67-location-and-social-relations. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 69,
+      "bookPage": 325,
+      "headings": [
+        "Transitiivi- ja intransitiiviverbit"
+      ],
+      "lessonIds": [
+        "g2-ref-p69-transitivity"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p11-transitivity. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 70,
+      "bookPage": 326,
+      "headings": [
+        "Lausetyypit: minulla on, huoneessa on, minun täytyy, on hauskaa"
+      ],
+      "lessonIds": [
+        "g2-ref-p70-sentence-patterns"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p7-necessity, SM1 possession and existential sentences. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 71,
+      "bookPage": 327,
+      "headings": [
+        "X on millainen"
+      ],
+      "lessonIds": [
+        "g2-ref-p71-predicate-adjective-reference"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p39-predicate-adjectives. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 72,
+      "bookPage": 328,
+      "headings": [
+        "Objektin käyttö"
+      ],
+      "lessonIds": [
+        "g2-ref-p72-object-meaning"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p8-object-case. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 73,
+      "bookPage": 329,
+      "headings": [
+        "Objektin muodot"
+      ],
+      "lessonIds": [
+        "g2-ref-p73-object-forms"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p8-object-case, SM1 object and personal pronoun forms. Unique added summary patterns have their own assessed lessons."
+    },
+    {
+      "book": 2,
+      "pdfPage": 74,
+      "bookPage": 330,
+      "headings": [
+        "Postpositiot ja prepositiot"
+      ],
+      "lessonIds": [
+        "g2-p74-adpositions-reference",
+        "g2-ref-p74-adposition-inventory"
+      ],
+      "note": "Ending mini-grammar recap: explicit paradigms and rules are retained in reference panels. Reuse earlier lessons: g2-p74-adpositions-reference, SM1 postpositions. Unique added summary patterns have their own assessed lessons."
+    }
+  ],
+  "lessonCount": 89,
+  "referencePanelCount": 55,
+  "questionCount": 552
+}

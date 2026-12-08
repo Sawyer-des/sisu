@@ -72,3 +72,13 @@ Appearance and navigation: coordinated light/dark palettes, responsive layouts d
 Unfinished signed-in sessions save automatically to the account, with synchronous per-account device recovery for interrupted saves. Overview and Practice list In progress sets. Reopening an active session restores its fixed deck, position, answers and matching board. Browse-only sessions save their place without changing recall progress. App update notices are dismissible and are deferred during active study.
 
 SM2 Chapter 3 vocabulary correction: printed phrases and paired alternatives remain one card; vocabulary-list omissions are restored in source order. Entries shared by two vocabulary sections have multiple topic memberships and one chapter card. Old IDs/progress keys resolve to combined cards. Grammar-example lists and new running-text vocabulary are excluded.
+# Grammar workshop
+
+The Grammar navigation opens a separate learning system. It offers lessons in book order, topic and verb-type filters, worked examples with revealable English, paradigm tables, guided practice, written recall, choice checks, and ungraded rule cards. The Reference view collects summary tables; Source coverage maps each supplied PDF page to content.
+
+`grammar.json` is the authoritative grammar content. Each lesson has a permanent `id`, book/chapter/order, source `pdfPages` and `bookPages`, rules, tables, translated examples, pitfalls, and exercises. Exercise IDs are permanent too. Exercises use `choice`, `input`, or `order`; each needs `prompt`, accepted `answers`, a hint and an explanation. Choice questions additionally need `options`; word-order questions need `tokens`. Reference panels follow the lesson shape but can omit practice exercises. Keep IDs stable when correcting formatting or prose. Use a new ID when changing what a question tests, to avoid attaching old answers to a different question.
+
+Edit `grammar.json`, update its source-coverage records, run `npm test`, and then `npm run build`. The release script regenerates `dist/grammar-data.js` automatically. Do not edit the generated hashed assets. Original PDFs and extracted page images are not published in the repository.
+
+Grammar progress, submitted answers, unfinished sets, typed drafts, choices and word-order selections save per signed-in account. Guest practice remains untracked. Rule-card browsing saves only the place in a set. Old clients that omit the grammar state cannot erase it when saving vocabulary. Account backups include grammar alongside vocabulary.
+
