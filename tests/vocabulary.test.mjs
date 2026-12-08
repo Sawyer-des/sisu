@@ -1,12 +1,32 @@
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import vm from 'node:vm';import {webcrypto} from 'node:crypto';
 const root=new URL('../',import.meta.url),seed=JSON.parse(fs.readFileSync(new URL('vocabulary.json',root),'utf8'));
 test('headwords are unique within every chapter and all merged senses have grammatical labels',()=>{
- const keys=seed.entries.map(e=>`${e.book}|${e.chapter}|${e.fi.normalize('NFC').trim().toLocaleLowerCase('fi')}`);assert.equal(new Set(keys).size,keys.length);assert.equal(keys.length,2414);
- assert.equal(seed.entries.filter(e=>e.book===1).length,1253);assert.equal(seed.entries.filter(e=>e.book===2).length,1161);
+ const keys=seed.entries.map(e=>`${e.book}|${e.chapter}|${e.fi.normalize('NFC').trim().toLocaleLowerCase('fi')}`);assert.equal(new Set(keys).size,keys.length);assert.equal(keys.length,3485);
+ assert.equal(seed.entries.filter(e=>e.book===1).length,1873);assert.equal(seed.entries.filter(e=>e.book===2).length,1612);
  for(const e of seed.entries.filter(e=>e.senses)){assert.ok(e.senses.length>1);for(const sense of e.senses){assert.ok(e.en.includes(sense.en));assert.ok(e.pos.split('+').includes(sense.pos));}}
- assert.equal(Object.keys(seed.entryAliases).length,34);for(const id of Object.values(seed.entryAliases))assert.ok(seed.entries.some(e=>e.id===id));
+ assert.equal(Object.keys(seed.entryAliases).length,131);for(const id of Object.values(seed.entryAliases))assert.ok(seed.entries.some(e=>e.id===id));
  const nature=seed.entries.filter(e=>e.section==='sm2-c3-nature'&&e.fi==='kuusi');assert.equal(nature.length,1);assert.equal(nature[0].en,'spruce tree');assert.equal(nature[0].sourcePage,89);
  const number=seed.entries.find(e=>e.id==='e1658');assert.equal(number.section,'sm1-c1-numbers');assert.equal(number.en,'six');assert.equal(number.sourcePage,15);
+});
+
+const fullAudit=JSON.parse(fs.readFileSync(new URL('vocabulary-audit-2026-12.json',root),'utf8'));
+test('every audited printed row is represented in its source chapter and topic with exact provenance',()=>{
+ assert.equal(fullAudit.chapters.length,16);assert.equal(fullAudit.sourceRows.length,3108);assert.equal(fullAudit.after,seed.entries.length);
+ const byId=new Map(seed.entries.map(e=>[e.id,e]));
+ for(const row of fullAudit.sourceRows){const e=byId.get(row.id);assert.ok(e,row.fi);assert.equal(e.chapter,row.chapter);assert.ok(e.section===row.section||e.sections?.includes(row.section));assert.ok(e.sourcePages.includes(row.page));assert.ok(e.sourceRows.some(r=>r.fi===row.fi&&r.page===row.page&&r.section===row.section));assert.ok(Number.isInteger(e.sourceOrder[row.section]));}
+ for(const c of fullAudit.chapters){assert.equal(seed.entries.filter(e=>e.chapter===c.chapter).length,c.after);const rows=fullAudit.sourceRows.filter(r=>r.chapter===c.chapter);for(const section of new Set(rows.map(r=>r.section))){const ids=[...new Set(rows.filter(r=>r.section===section).map(r=>r.id))];const actual=seed.entries.filter(e=>e.chapter===c.chapter&&(e.section===section||e.sections?.includes(section))&&e.sourceOrder?.[section]!==undefined).sort((a,b)=>a.sourceOrder[section]-b.sourceOrder[section]).map(e=>e.id);assert.deepEqual(actual,ids);}}
+});
+test('full audit retains unmatched entries and carries merged IDs and progress keys to canonical cards',()=>{
+ const byId=new Map(seed.entries.map(e=>[e.id,e]));
+ for(const previous of fullAudit.retainedUnmatched){const e=byId.get(previous.id);assert.ok(e);assert.equal(e.fi,previous.fi);assert.equal(e.en,previous.en);assert.equal(e.chapter,previous.chapter);}
+ for(const change of fullAudit.changes)for(const previous of change.previous){assert.equal(seed.entryAliases[previous.id]||previous.id,change.id);const legacy=seed.legacyProgressKeys[change.id];assert.ok(legacy.some(k=>k.startsWith(previous.fi+'|')&&k.endsWith('|'+previous.en)));}
+ for(const [old,id] of Object.entries(seed.entryAliases)){assert.ok(byId.has(id));assert.ok(!seed.entryAliases[id]);assert.notEqual(old,id);}
+});
+test('new paired noun/verb cards accept each printed Finnish alternative and show both word types',()=>{
+ const run=app();run("session={direction:'en-fi'}");
+ const expected=[['mainos, mainostaa',['mainos','mainostaa'],'N','V1'],['tilata, tilaus',['tilata','tilaus'],'V4','N'],['levätä, lepo',['levätä','lepo'],'V4','N']];
+ for(const [fi,forms,...types] of expected){const e=seed.entries.find(e=>e.fi===fi);assert.ok(e,fi);for(const type of types)assert.ok(e.pos.split('+').includes(type));for(const form of forms)assert.ok(run(`accepted(${JSON.stringify(form)},SEED.entries.find(e=>e.id===${JSON.stringify(e.id)}))`));}
+ assert.equal(run("posLabel('V')"),'Verb');
 });
 function app(storage=new Map()){const element=()=>({innerHTML:'',textContent:'',style:{},dataset:{},classList:{toggle(){}},setAttribute(){},focus(){},showModal(){},close(){},querySelectorAll(){return []}}),nodes=new Map();const document={querySelector(q){if(!nodes.has(q))nodes.set(q,element());return nodes.get(q)},querySelectorAll(){return []},addEventListener(){}};const context={document,localStorage:{getItem(k){return storage.get(k)??null},setItem(k,v){storage.set(k,v)}},setTimeout(){},clearTimeout(){},console,Date,crypto:webcrypto,Blob,URL,scrollTo(){}};context.window=context;vm.createContext(context);vm.runInContext(fs.readFileSync(new URL('dist/data.js',root),'utf8'),context);vm.runInContext(fs.readFileSync(new URL('dist/app.js',root),'utf8'),context);return code=>vm.runInContext(code,context)}
 test('combined senses work in quizzes; legacy progress and stars remain available',()=>{
@@ -139,3 +159,4 @@ test('saved decks from before paired-entry fixes skip merged duplicates without 
  run(`const restored=unpackSession(${JSON.stringify(data)})`);assert.equal(run('restored.words.length'),2);assert.equal(run('restored.index'),1);assert.equal(run('restored.words[1].id'),'e1540');
  run("view='library';bookFilter='2';sectionFilter='sm2-c3-rights'");assert.equal(run("filteredWords()[0].fi"),'jokainen');assert.equal(run("filteredWords()[1].fi"),'oikeus');
 });
+
