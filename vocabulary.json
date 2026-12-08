@@ -22705,6 +22705,780 @@
       "originalSection": "s71"
     },
     {
+      "id": "sm2c3-001",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "mökki",
+      "en": "cottage; summer cabin",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "mökki",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 0
+      }
+    },
+    {
+      "id": "e1535",
+      "fi": "kalastaa",
+      "en": "to fish",
+      "pos": "V1",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "kalastaa",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 1
+      }
+    },
+    {
+      "id": "sm2c3-003",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "saunoa",
+      "en": "to take a sauna",
+      "pos": "V1",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "saunoa",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 2
+      }
+    },
+    {
+      "id": "e1577",
+      "fi": "pyytää mukaan",
+      "en": "to invite someone along; to ask someone to come along",
+      "pos": "V1",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "pyytää mukaan",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 3
+      }
+    },
+    {
+      "id": "sm2c3-005",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "muut",
+      "en": "the others",
+      "pos": "PR",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "muut",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 4
+      }
+    },
+    {
+      "id": "sm2c3-006",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "jo",
+      "en": "already",
+      "pos": "AV",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "jo",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 5
+      }
+    },
+    {
+      "id": "sm2c3-007",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "parkkipaikka",
+      "en": "parking lot; parking space",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "parkkipaikka",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 6
+      }
+    },
+    {
+      "id": "e1536",
+      "fi": "vihdoin",
+      "en": "finally; at last",
+      "pos": "AV",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "vihdoin",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 7
+      }
+    },
+    {
+      "id": "sm2c3-009",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "sori = anteeksi",
+      "en": "sorry; excuse me",
+      "pos": "IN",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "sori = anteeksi",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "finnishAlternatives": [
+        "sori",
+        "anteeksi"
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 8
+      }
+    },
+    {
+      "id": "e1551",
+      "fi": "olla myöhässä",
+      "en": "to be late",
+      "pos": "PH",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "olla myöhässä",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 9
+      }
+    },
+    {
+      "id": "sm2c3-011",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "tehdä loppuun",
+      "en": "to finish; to complete",
+      "pos": "PH",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "tehdä loppuun",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 10
+      }
+    },
+    {
+      "id": "e1537",
+      "fi": "työjuttu = työasia",
+      "en": "work matter; work-related thing",
+      "pos": "N",
+      "spoken": true,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "työjuttu = työasia",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "finnishAlternatives": [
+        "työjuttu",
+        "työasia"
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 11
+      }
+    },
+    {
+      "id": "e1539",
+      "fi": "haitata",
+      "en": "to bother; to matter; to hinder",
+      "pos": "V4",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "haitata",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 12
+      }
+    },
+    {
+      "id": "e1540",
+      "fi": "pääasia",
+      "en": "main thing; most important thing",
+      "pos": "N",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "pääasia",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 13
+      }
+    },
+    {
+      "id": "sm2c3-015",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "soida",
+      "en": "to ring; to play (music or a sound)",
+      "pos": "V2",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "soida",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 14
+      }
+    },
+    {
+      "id": "e1541",
+      "fi": "kohti",
+      "en": "toward",
+      "pos": "PO",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "kohti",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 15
+      }
+    },
+    {
+      "id": "sm2c3-017",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "muuten",
+      "en": "by the way; otherwise",
+      "pos": "AV",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "muuten",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 16
+      }
+    },
+    {
+      "id": "sm2c3-018",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "olla mukana",
+      "en": "to be along; to have something with you",
+      "pos": "PH",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "olla mukana",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 17
+      }
+    },
+    {
+      "id": "e1545",
+      "fi": "ei mitään / ei mikään",
+      "en": "nothing; not anything",
+      "pos": "PR",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "ei mitään / ei mikään",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "finnishAlternatives": [
+        "ei mitään",
+        "ei mikään"
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 18
+      }
+    },
+    {
+      "id": "e1542",
+      "fi": "pysähtyä",
+      "en": "to stop (moving)",
+      "pos": "V1",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "pysähtyä",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 19
+      }
+    },
+    {
+      "id": "sm2c3-021",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "jossain = jossakin",
+      "en": "somewhere",
+      "pos": "AV",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "jossain = jossakin",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "finnishAlternatives": [
+        "jossain",
+        "jossakin"
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 20
+      }
+    },
+    {
+      "id": "sm2c3-022",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "joka tapauksessa",
+      "en": "in any case; anyway",
+      "pos": "PH",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "joka tapauksessa",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 21
+      }
+    },
+    {
+      "id": "e1543",
+      "fi": "ladata",
+      "en": "to charge; to load; to download",
+      "pos": "V4",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "ladata",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 22
+      }
+    },
+    {
+      "id": "e1544",
+      "fi": "toisaalta",
+      "en": "on the other hand",
+      "pos": "AV",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "toisaalta",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 23
+      }
+    },
+    {
+      "id": "e1546",
+      "fi": "puolivälissä",
+      "en": "halfway; midway",
+      "pos": "AV",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "puolivälissä",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 24
+      }
+    },
+    {
+      "id": "sm2c3-026",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "laittaa",
+      "en": "to put; to place",
+      "pos": "V1",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "laittaa",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 25
+      }
+    },
+    {
+      "id": "e1547",
+      "fi": "lataus",
+      "en": "charging; loading",
+      "pos": "N",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "lataus",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 26
+      }
+    },
+    {
+      "id": "sm2c3-028",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "huoltoasema",
+      "en": "gas station; service station",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "huoltoasema",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 27
+      }
+    },
+    {
+      "id": "sm2c3-029",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "jatkaa matkaa",
+      "en": "to continue the journey",
+      "pos": "V1",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "jatkaa matkaa",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 28
+      }
+    },
+    {
+      "id": "sm2c3-030",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "perillä",
+      "en": "at the destination; arrived",
+      "pos": "AV",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "perillä",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 29
+      }
+    },
+    {
+      "id": "sm2c3-031",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "ikävä",
+      "en": "unpleasant; unfortunate",
+      "pos": "A",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "ikävä",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 30
+      }
+    },
+    {
       "id": "e1529",
       "fi": "yllätys",
       "en": "surprise",
@@ -22713,9 +23487,2358 @@
       "book": 2,
       "chapter": "sm2-3",
       "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s72"
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s72",
+      "sourcePlacement": "located",
+      "sourceForm": "yllätys",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 31
+      }
+    },
+    {
+      "id": "sm2c3-033",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "Hitto!",
+      "en": "damn! (mild exclamation)",
+      "pos": "IN",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "Hitto!",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 32
+      }
+    },
+    {
+      "id": "e1548",
+      "fi": "me ajettiin = ajoimme",
+      "en": "we drove (spoken = standard Finnish)",
+      "pos": "PH",
+      "spoken": true,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "me ajettiin = ajoimme",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "finnishAlternatives": [
+        "me ajettiin",
+        "ajoimme"
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 33
+      }
+    },
+    {
+      "id": "sm2c3-035",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "tänne",
+      "en": "here; to here (movement)",
+      "pos": "AV",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "tänne",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 34
+      }
+    },
+    {
+      "id": "e1532",
+      "fi": "sulla ei oo = sinulla ei ole",
+      "en": "you do not have (spoken = standard Finnish)",
+      "pos": "PH",
+      "spoken": true,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s72",
+      "sourcePlacement": "located",
+      "sourceForm": "sulla ei oo = sinulla ei ole",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "finnishAlternatives": [
+        "sulla ei oo",
+        "sinulla ei ole"
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 35
+      }
+    },
+    {
+      "id": "sm2c3-037",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "Ei hätää!",
+      "en": "no worries; do not worry",
+      "pos": "PH",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "Ei hätää!",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 36
+      }
+    },
+    {
+      "id": "e1549",
+      "fi": "vara-avain",
+      "en": "spare key",
+      "pos": "N",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "vara-avain",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 37
+      }
+    },
+    {
+      "id": "e1550",
+      "fi": "taitaa",
+      "en": "to seem; to be likely",
+      "pos": "V1",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "taitaa",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 38
+      }
+    },
+    {
+      "id": "e1552",
+      "fi": "olla paikalla",
+      "en": "to be present; to be there",
+      "pos": "PH",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "olla paikalla",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 39
+      }
+    },
+    {
+      "id": "sm2c3-041",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "ainakin",
+      "en": "at least",
+      "pos": "AV",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "ainakin",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 40
+      }
+    },
+    {
+      "id": "sm2c3-042",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "kantaa",
+      "en": "to carry",
+      "pos": "V1",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "kantaa",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 41
+      }
+    },
+    {
+      "id": "sm2c3-043",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "tavara",
+      "en": "item; belongings",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "tavara",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 42
+      }
+    },
+    {
+      "id": "e1553",
+      "fi": "hakata polttopuut",
+      "en": "to chop the firewood",
+      "pos": "V4",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "hakata polttopuut",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 43
+      }
+    },
+    {
+      "id": "e1554",
+      "fi": "vihta / vasta",
+      "en": "birch sauna whisk",
+      "pos": "N",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "vihta / vasta",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main",
+        "sm2-c3-sauna"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "finnishAlternatives": [
+        "vihta",
+        "vasta"
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 44
+      }
+    },
+    {
+      "id": "e1578",
+      "fi": "lämmittää",
+      "en": "to heat; to warm up",
+      "pos": "V1",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "lämmittää",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 45
+      }
+    },
+    {
+      "id": "sm2c3-047",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "sillä aikaa",
+      "en": "meanwhile; in the meantime",
+      "pos": "PH",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "sillä aikaa",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 46
+      }
+    },
+    {
+      "id": "e1555",
+      "fi": "lämmetä",
+      "en": "to warm up; to become warmer",
+      "pos": "V6",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "lämmetä",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 47
+      }
+    },
+    {
+      "id": "e1556",
+      "fi": "sytyttää",
+      "en": "to light; to ignite",
+      "pos": "V1",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "sytyttää",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 48
+      }
+    },
+    {
+      "id": "sm2c3-050",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "tuli",
+      "en": "fire",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "tuli",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 49
+      }
+    },
+    {
+      "id": "e1557",
+      "fi": "syttyä",
+      "en": "to catch fire; to ignite",
+      "pos": "V1",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "syttyä",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 50
+      }
+    },
+    {
+      "id": "e1558",
+      "fi": "onneksi",
+      "en": "fortunately; luckily",
+      "pos": "AV",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "onneksi",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 51
+      }
+    },
+    {
+      "id": "e1559",
+      "fi": "kuiva",
+      "en": "dry",
+      "pos": "A",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "kuiva",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 52
+      }
+    },
+    {
+      "id": "e1560",
+      "fi": "grillata",
+      "en": "to grill; to barbecue",
+      "pos": "V4",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "grillata",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 53
+      }
+    },
+    {
+      "id": "e1561",
+      "fi": "välillä",
+      "en": "sometimes; in between",
+      "pos": "AV",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "välillä",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 54
+      }
+    },
+    {
+      "id": "e1562",
+      "fi": "vilvoitella",
+      "en": "to cool off (after sauna)",
+      "pos": "V3",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "vilvoitella",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 55
+      }
+    },
+    {
+      "id": "sm2c3-057",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "vaikka",
+      "en": "although; even though",
+      "pos": "CO",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "vaikka",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 56
+      }
+    },
+    {
+      "id": "e1563",
+      "fi": "viiletä",
+      "en": "to cool down; to get colder",
+      "pos": "V6",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "viiletä",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 57
+      }
+    },
+    {
+      "id": "e1564",
+      "fi": "tarjeta",
+      "en": "to be warm enough; to manage in the cold",
+      "pos": "V6",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "tarjeta",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 58
+      }
+    },
+    {
+      "id": "e1648",
+      "fi": "hyttynen",
+      "en": "mosquito",
+      "pos": "N",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-nature",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s81",
+      "sourcePlacement": "located",
+      "sourceForm": "hyttynen",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main",
+        "sm2-c3-nature"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 59
+      }
+    },
+    {
+      "id": "e1565",
+      "fi": "valvoa myöhään",
+      "en": "to stay up late",
+      "pos": "V1",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "valvoa myöhään",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 60
+      }
+    },
+    {
+      "id": "e1567",
+      "fi": "ainoa",
+      "en": "only; sole",
+      "pos": "A",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "ainoa",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 61
+      }
+    },
+    {
+      "id": "e1568",
+      "fi": "uskaltaa",
+      "en": "to dare",
+      "pos": "V1",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "uskaltaa",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 62
+      }
+    },
+    {
+      "id": "sm2c3-064",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "tota = tuota",
+      "en": "um; well (hesitation)",
+      "pos": "IN",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "tota = tuota",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "finnishAlternatives": [
+        "tota",
+        "tuota"
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 63
+      }
+    },
+    {
+      "id": "sm2c3-065",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "porras",
+      "en": "stair; step",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "porras",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 64
+      }
+    },
+    {
+      "id": "e1569",
+      "fi": "korjata",
+      "en": "to repair; to fix",
+      "pos": "V4",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "korjata",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 65
+      }
+    },
+    {
+      "id": "e1570",
+      "fi": "porukka",
+      "en": "group; crowd; bunch of people",
+      "pos": "N",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "porukka",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 66
+      }
+    },
+    {
+      "id": "e1571",
+      "fi": "homma = työ",
+      "en": "job; task; work",
+      "pos": "N",
+      "spoken": true,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "homma = työ",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "finnishAlternatives": [
+        "homma",
+        "työ"
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 67
+      }
+    },
+    {
+      "id": "e1572",
+      "fi": "kaataa",
+      "en": "to fell (a tree); to knock over; to pour",
+      "pos": "V1",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "kaataa",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 68
+      }
+    },
+    {
+      "id": "e1573",
+      "fi": "noi = nuo",
+      "en": "those (spoken = standard Finnish)",
+      "pos": "PR",
+      "spoken": true,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "noi = nuo",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "finnishAlternatives": [
+        "noi",
+        "nuo"
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 69
+      }
+    },
+    {
+      "id": "e1657",
+      "fi": "kuusi",
+      "en": "spruce tree",
+      "pos": "N",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-nature",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s82",
+      "sourcePlacement": "located",
+      "sourcePage": 89,
+      "sourceForm": "kuusi",
+      "sections": [
+        "sm2-c3-main",
+        "sm2-c3-nature"
+      ],
+      "sourcePages": [
+        84,
+        89
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 70
+      }
+    },
+    {
+      "id": "e1575",
+      "fi": "kaatua",
+      "en": "to fall over; to topple",
+      "pos": "V1",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s73",
+      "sourcePlacement": "located",
+      "sourceForm": "kaatua",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 71
+      }
+    },
+    {
+      "id": "sm2c3-073",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "kohta",
+      "en": "soon",
+      "pos": "AV",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "kohta",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 72
+      }
+    },
+    {
+      "id": "sm2c3-074",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "päälle",
+      "en": "onto; on top of",
+      "pos": "PO",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "päälle",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 84,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        84
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 73
+      }
+    },
+    {
+      "id": "e1623",
+      "fi": "hauki",
+      "en": "pike (fish)",
+      "pos": "N",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-nature",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s78",
+      "sourcePlacement": "located",
+      "sourceForm": "hauki",
+      "sourcePage": 85,
+      "sections": [
+        "sm2-c3-main",
+        "sm2-c3-nature"
+      ],
+      "sourcePages": [
+        85
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 74
+      }
+    },
+    {
+      "id": "e1624",
+      "fi": "ahven",
+      "en": "perch (fish)",
+      "pos": "N",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-nature",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s78",
+      "sourcePlacement": "located",
+      "sourceForm": "ahven",
+      "sourcePage": 85,
+      "sections": [
+        "sm2-c3-main",
+        "sm2-c3-nature"
+      ],
+      "sourcePages": [
+        85
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 75
+      }
+    },
+    {
+      "id": "sm2c3-077",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "paistaa",
+      "en": "to fry; to cook (fish, in this chapter)",
+      "pos": "V1",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "paistaa",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 85,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        85
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 76
+      }
+    },
+    {
+      "id": "e1580",
+      "fi": "rantakallio",
+      "en": "rocky shore; shoreline rock",
+      "pos": "N",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s74",
+      "sourcePlacement": "located",
+      "sourceForm": "rantakallio",
+      "sourcePage": 85,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        85
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 77
+      }
+    },
+    {
+      "id": "e1581",
+      "fi": "nukkua pitkään",
+      "en": "to sleep late; to sleep for a long time",
+      "pos": "V1",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s74",
+      "sourcePlacement": "located",
+      "sourceForm": "nukkua pitkään",
+      "sourcePage": 85,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        85
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 78
+      }
+    },
+    {
+      "id": "e1582",
+      "fi": "riippumatto",
+      "en": "hammock",
+      "pos": "N",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s74",
+      "sourcePlacement": "located",
+      "sourceForm": "riippumatto",
+      "sourcePage": 85,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        85
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 79
+      }
+    },
+    {
+      "id": "e1583",
+      "fi": "sanaristikko",
+      "en": "crossword puzzle",
+      "pos": "N",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s74",
+      "sourcePlacement": "located",
+      "sourceForm": "sanaristikko",
+      "sourcePage": 85,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        85
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 80
+      }
+    },
+    {
+      "id": "e1585",
+      "fi": "heittää tikkaa",
+      "en": "to play darts; to throw darts",
+      "pos": "V1",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s74",
+      "sourcePlacement": "located",
+      "sourceForm": "heittää tikkaa",
+      "sourcePage": 85,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        85
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 81
+      }
+    },
+    {
+      "id": "sm2c3-083",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "ennen",
+      "en": "before",
+      "pos": "PO",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "ennen",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 85,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        85
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 82
+      }
+    },
+    {
+      "id": "e1579",
+      "fi": "kotiinlähtö",
+      "en": "departure for home",
+      "pos": "N",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s74",
+      "sourcePlacement": "located",
+      "sourceForm": "kotiinlähtö",
+      "sourcePage": 85,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        85
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 83
+      }
+    },
+    {
+      "id": "sm2c3-085",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "viimeinen",
+      "en": "last; final",
+      "pos": "A",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "viimeinen",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 85,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        85
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 84
+      }
+    },
+    {
+      "id": "sm2c3-086",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "päin",
+      "en": "toward; in the direction of",
+      "pos": "AV",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "päin",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 85,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        85
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 85
+      }
+    },
+    {
+      "id": "sm2c3-087",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "mukaan",
+      "en": "along (joining someone)",
+      "pos": "AV",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "mukaan",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 85,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        85
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 86
+      }
+    },
+    {
+      "id": "sm2c3-088",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-main",
+      "spoken": false,
+      "fi": "mukana",
+      "en": "along; with someone or something",
+      "pos": "AV",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "mukana",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 85,
+      "sections": [
+        "sm2-c3-main"
+      ],
+      "sourcePages": [
+        85
+      ],
+      "sourceOrder": {
+        "sm2-c3-main": 87
+      }
+    },
+    {
+      "id": "e1587",
+      "fi": "laudeliina = pefletti",
+      "en": "sauna bench towel; sauna seat cover",
+      "pos": "N",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-sauna",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s75",
+      "sourcePlacement": "located",
+      "sourceForm": "laudeliina = pefletti",
+      "sourcePage": 86,
+      "sections": [
+        "sm2-c3-sauna"
+      ],
+      "sourcePages": [
+        86
+      ],
+      "finnishAlternatives": [
+        "laudeliina",
+        "pefletti"
+      ],
+      "sourceOrder": {
+        "sm2-c3-sauna": 0
+      }
+    },
+    {
+      "id": "e1591",
+      "fi": "laude / lauteet",
+      "en": "sauna bench; sauna benches",
+      "pos": "N",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-sauna",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s75",
+      "sourcePlacement": "located",
+      "sourceForm": "laude / lauteet",
+      "sourcePage": 86,
+      "sections": [
+        "sm2-c3-sauna"
+      ],
+      "sourcePages": [
+        86
+      ],
+      "finnishAlternatives": [
+        "laude",
+        "lauteet"
+      ],
+      "sourceOrder": {
+        "sm2-c3-sauna": 1
+      }
+    },
+    {
+      "id": "e1593",
+      "fi": "vihtoa / vastoa",
+      "en": "to whisk oneself with birch twigs in a sauna",
+      "pos": "V1",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-sauna",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s75",
+      "sourcePlacement": "located",
+      "sourceForm": "vihtoa / vastoa",
+      "sourcePage": 86,
+      "sections": [
+        "sm2-c3-sauna"
+      ],
+      "sourcePages": [
+        86
+      ],
+      "finnishAlternatives": [
+        "vihtoa",
+        "vastoa"
+      ],
+      "sourceOrder": {
+        "sm2-c3-sauna": 2
+      }
+    },
+    {
+      "id": "sm2c3-092",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-sauna",
+      "spoken": false,
+      "fi": "kiuas",
+      "en": "sauna heater; sauna stove",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "kiuas",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 86,
+      "sections": [
+        "sm2-c3-sauna"
+      ],
+      "sourcePages": [
+        86
+      ],
+      "sourceOrder": {
+        "sm2-c3-sauna": 3
+      }
+    },
+    {
+      "id": "sm2c3-093",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-sauna",
+      "spoken": false,
+      "fi": "heittää löylyä",
+      "en": "to throw water on the sauna stones",
+      "pos": "V1",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "heittää löylyä",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 86,
+      "sections": [
+        "sm2-c3-sauna"
+      ],
+      "sourcePages": [
+        86
+      ],
+      "sourceOrder": {
+        "sm2-c3-sauna": 4
+      }
+    },
+    {
+      "id": "sm2c3-094",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-nature",
+      "spoken": false,
+      "fi": "niemi",
+      "en": "peninsula; cape",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "niemi",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 87,
+      "sections": [
+        "sm2-c3-nature"
+      ],
+      "sourcePages": [
+        87
+      ],
+      "sourceOrder": {
+        "sm2-c3-nature": 0
+      }
+    },
+    {
+      "id": "sm2c3-095",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-nature",
+      "spoken": false,
+      "fi": "aalto",
+      "en": "wave",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "aalto",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 87,
+      "sections": [
+        "sm2-c3-nature"
+      ],
+      "sourcePages": [
+        87
+      ],
+      "sourceOrder": {
+        "sm2-c3-nature": 1
+      }
+    },
+    {
+      "id": "sm2c3-096",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-nature",
+      "spoken": false,
+      "fi": "lohi",
+      "en": "salmon",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "lohi",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 87,
+      "sections": [
+        "sm2-c3-nature"
+      ],
+      "sourcePages": [
+        87
+      ],
+      "sourceOrder": {
+        "sm2-c3-nature": 2
+      }
+    },
+    {
+      "id": "sm2c3-097",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-nature",
+      "spoken": false,
+      "fi": "heinä",
+      "en": "grass; hay",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "heinä",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 89,
+      "sections": [
+        "sm2-c3-nature"
+      ],
+      "sourcePages": [
+        89
+      ],
+      "sourceOrder": {
+        "sm2-c3-nature": 3
+      }
+    },
+    {
+      "id": "sm2c3-098",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-nature",
+      "spoken": false,
+      "fi": "ruoho",
+      "en": "grass; lawn grass",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "ruoho",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 89,
+      "sections": [
+        "sm2-c3-nature"
+      ],
+      "sourcePages": [
+        89
+      ],
+      "sourceOrder": {
+        "sm2-c3-nature": 4
+      }
+    },
+    {
+      "id": "sm2c3-099",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-nature",
+      "spoken": false,
+      "fi": "sammal",
+      "en": "moss",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "sammal",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 89,
+      "sections": [
+        "sm2-c3-nature",
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        89,
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-nature": 5,
+        "sm2-c3-rights": 19
+      }
+    },
+    {
+      "id": "sm2c3-100",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-nature",
+      "spoken": false,
+      "fi": "sieni",
+      "en": "mushroom",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "sieni",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 89,
+      "sections": [
+        "sm2-c3-nature"
+      ],
+      "sourcePages": [
+        89
+      ],
+      "sourceOrder": {
+        "sm2-c3-nature": 6
+      }
+    },
+    {
+      "id": "sm2c3-101",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-nature",
+      "spoken": false,
+      "fi": "jäkälä",
+      "en": "lichen",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "jäkälä",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 89,
+      "sections": [
+        "sm2-c3-nature",
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        89,
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-nature": 7,
+        "sm2-c3-rights": 20
+      }
+    },
+    {
+      "id": "e1670",
+      "fi": "jokainen",
+      "en": "each; everyone; every",
+      "pos": "PR",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s83",
+      "sourcePlacement": "located",
+      "sourceForm": "jokainen",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 0
+      }
+    },
+    {
+      "id": "sm2c3-103",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "spoken": false,
+      "fi": "oikeus",
+      "en": "right; entitlement",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "oikeus",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 1
+      }
+    },
+    {
+      "id": "sm2c3-104",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "spoken": false,
+      "fi": "jokaisenoikeus = jokamiehenoikeus",
+      "en": "right of public access to nature",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "jokaisenoikeus = jokamiehenoikeus",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "finnishAlternatives": [
+        "jokaisenoikeus",
+        "jokamiehenoikeus"
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 2
+      }
+    },
+    {
+      "id": "sm2c3-105",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "spoken": false,
+      "fi": "liikkua",
+      "en": "to move; to travel around",
+      "pos": "V1",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "liikkua",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 3
+      }
+    },
+    {
+      "id": "sm2c3-106",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "spoken": false,
+      "fi": "vapaasti",
+      "en": "freely",
+      "pos": "AV",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "vapaasti",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 4
+      }
+    },
+    {
+      "id": "e1606",
+      "fi": "luonto",
+      "en": "nature",
+      "pos": "N",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-nature",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s77",
+      "sourcePlacement": "located",
+      "sourceForm": "luonto",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-nature",
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 5
+      }
+    },
+    {
+      "id": "e1671",
+      "fi": "lupa",
+      "en": "permission; permit",
+      "pos": "N",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s83",
+      "sourcePlacement": "located",
+      "sourceForm": "lupa",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 6
+      }
+    },
+    {
+      "id": "sm2c3-109",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "spoken": false,
+      "fi": "maanomistaja",
+      "en": "landowner",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "maanomistaja",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 7
+      }
+    },
+    {
+      "id": "sm2c3-110",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "spoken": false,
+      "fi": "ei kuitenkaan",
+      "en": "not ... however; nevertheless (in negative clauses)",
+      "pos": "PH",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "ei kuitenkaan",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 8
+      }
+    },
+    {
+      "id": "sm2c3-111",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "spoken": false,
+      "fi": "vahingoittaa",
+      "en": "to damage; to harm",
+      "pos": "V1",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "vahingoittaa",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 9
+      }
+    },
+    {
+      "id": "sm2c3-112",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "spoken": false,
+      "fi": "paitsi",
+      "en": "except",
+      "pos": "PE",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "paitsi",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 10
+      }
+    },
+    {
+      "id": "e1617",
+      "fi": "pelto",
+      "en": "field (agricultural)",
+      "pos": "N",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-nature",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s77",
+      "sourcePlacement": "located",
+      "sourceForm": "pelto",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-nature",
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 11
+      }
+    },
+    {
+      "id": "sm2c3-114",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "spoken": false,
+      "fi": "retkeillä",
+      "en": "to hike; to go on outings in nature",
+      "pos": "V3",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "retkeillä",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 12
+      }
+    },
+    {
+      "id": "e1665",
+      "fi": "telttailla",
+      "en": "to camp",
+      "pos": "V3",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s83",
+      "sourcePlacement": "located",
+      "sourceForm": "telttailla",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 13
+      }
+    },
+    {
+      "id": "e1666",
+      "fi": "poimia",
+      "en": "to pick (berries or flowers); to gather",
+      "pos": "V1",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s83",
+      "sourcePlacement": "located",
+      "sourceForm": "poimia",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 14
+      }
+    },
+    {
+      "id": "sm2c3-117",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "spoken": false,
+      "fi": "onkia",
+      "en": "to fish with a rod and line",
+      "pos": "V1",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "onkia",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 15
+      }
+    },
+    {
+      "id": "sm2c3-118",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "spoken": false,
+      "fi": "pilkkiä",
+      "en": "to ice-fish",
+      "pos": "V1",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "pilkkiä",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 16
+      }
+    },
+    {
+      "id": "sm2c3-119",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "spoken": false,
+      "fi": "jää",
+      "en": "ice",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "jää",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 17
+      }
+    },
+    {
+      "id": "sm2c3-120",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "spoken": false,
+      "fi": "eläin",
+      "en": "animal",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "eläin",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 18
+      }
+    },
+    {
+      "id": "sm2c3-123",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "spoken": false,
+      "fi": "maa",
+      "en": "soil; earth; land",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "maa",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 21
+      }
+    },
+    {
+      "id": "sm2c3-124",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "spoken": false,
+      "fi": "roska",
+      "en": "piece of trash; litter",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "roska",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 22
+      }
+    },
+    {
+      "id": "sm2c3-125",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "spoken": false,
+      "fi": "moottoriajoneuvo",
+      "en": "motor vehicle",
+      "pos": "N",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "moottoriajoneuvo",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 23
+      }
+    },
+    {
+      "id": "sm2c3-126",
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "spoken": false,
+      "fi": "metsästää",
+      "en": "to hunt",
+      "pos": "V1",
+      "sourcePlacement": "located",
+      "placement": "source-verified",
+      "sourceForm": "metsästää",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 24
+      }
+    },
+    {
+      "id": "e1668",
+      "fi": "ilman",
+      "en": "without",
+      "pos": "PO+PE",
+      "spoken": false,
+      "book": 2,
+      "chapter": "sm2-3",
+      "section": "sm2-c3-rights",
+      "notes": "Printed vocabulary entry; kept together as listed in Suomen Mestari 2, Chapter 3.",
+      "placement": "source-verified",
+      "originalSection": "s83",
+      "sourceEntryIds": [
+        "e1668",
+        "e1669"
+      ],
+      "sourcePlacement": "located",
+      "sourceForm": "ilman",
+      "sourcePage": 90,
+      "sections": [
+        "sm2-c3-rights"
+      ],
+      "sourcePages": [
+        90
+      ],
+      "sourceOrder": {
+        "sm2-c3-rights": 25
+      }
     },
     {
       "id": "e1530",
@@ -22747,19 +25870,6 @@
       ]
     },
     {
-      "id": "e1532",
-      "fi": "sulla ei oo",
-      "en": "you don't have (spoken)",
-      "pos": "PH",
-      "spoken": true,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s72"
-    },
-    {
       "id": "e1533",
       "fi": "mökkinaapuri",
       "en": "cottage neighbor",
@@ -22786,659 +25896,9 @@
       "originalSection": "s72"
     },
     {
-      "id": "e1535",
-      "fi": "kalastaa",
-      "en": "to fish",
-      "pos": "V1",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1536",
-      "fi": "vihdoin",
-      "en": "finally; at last",
-      "pos": "AV",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1537",
-      "fi": "työjuttu",
-      "en": "work thing; work matter (spoken)",
-      "pos": "N",
-      "spoken": true,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1538",
-      "fi": "työasia",
-      "en": "work matter; work-related thing",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1539",
-      "fi": "haitata",
-      "en": "to bother; to matter; to hinder",
-      "pos": "V4",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1540",
-      "fi": "pääasia",
-      "en": "main thing; most important thing",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1541",
-      "fi": "kohti",
-      "en": "toward; towards",
-      "pos": "PO",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1542",
-      "fi": "pysähtyä",
-      "en": "to stop (moving)",
-      "pos": "V1",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1543",
-      "fi": "ladata",
-      "en": "to charge; to load; to download",
-      "pos": "V4",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1544",
-      "fi": "toisaalta",
-      "en": "on the other hand",
-      "pos": "AV",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1545",
-      "fi": "mikään",
-      "en": "anything; nothing (with negation)",
-      "pos": "PR",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1546",
-      "fi": "puolivälissä",
-      "en": "halfway; midway",
-      "pos": "AV",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1547",
-      "fi": "lataus",
-      "en": "charging; loading",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1548",
-      "fi": "me ajettiin",
-      "en": "we drove (spoken)",
-      "pos": "PH",
-      "spoken": true,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1549",
-      "fi": "vara-avain",
-      "en": "spare key",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1550",
-      "fi": "taitaa",
-      "en": "to seem; to be likely; to know how to",
-      "pos": "V1",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1551",
-      "fi": "olla myöhässä",
-      "en": "to be late",
-      "pos": "PH",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1552",
-      "fi": "olla paikalla",
-      "en": "to be present; to be at the site",
-      "pos": "PH",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1553",
-      "fi": "hakata",
-      "en": "to chop; to strike; to hammer",
-      "pos": "V4",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1554",
-      "fi": "vihta",
-      "en": "birch whisk used in sauna",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1555",
-      "fi": "lämmetä",
-      "en": "to warm up; to become warmer",
-      "pos": "V6",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1556",
-      "fi": "sytyttää",
-      "en": "to light; to ignite",
-      "pos": "V1",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1557",
-      "fi": "syttyä",
-      "en": "to catch fire; to ignite",
-      "pos": "V1",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1558",
-      "fi": "onneksi",
-      "en": "fortunately; luckily",
-      "pos": "AV",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1559",
-      "fi": "kuiva",
-      "en": "dry",
-      "pos": "A",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1560",
-      "fi": "grillata",
-      "en": "to grill; to barbecue",
-      "pos": "V4",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1561",
-      "fi": "välillä",
-      "en": "sometimes; in between",
-      "pos": "AV",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1562",
-      "fi": "vilvoitella",
-      "en": "to cool off (after sauna)",
-      "pos": "V3",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1563",
-      "fi": "viiletä",
-      "en": "to cool down; to get colder",
-      "pos": "V6",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1564",
-      "fi": "tarjeta",
-      "en": "to be warm enough; to manage in the cold",
-      "pos": "V6",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1565",
-      "fi": "valvoa",
-      "en": "to stay awake; to watch over",
-      "pos": "V1",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1566",
-      "fi": "myöhään",
-      "en": "late",
-      "pos": "AV",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1567",
-      "fi": "ainoa",
-      "en": "only; sole",
-      "pos": "A",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1568",
-      "fi": "uskaltaa",
-      "en": "to dare",
-      "pos": "V1",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1569",
-      "fi": "korjata",
-      "en": "to repair; to fix; to collect",
-      "pos": "V4",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1570",
-      "fi": "porukka",
-      "en": "group; crowd; bunch of people",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1571",
-      "fi": "homma",
-      "en": "job; task; thing (colloquial)",
-      "pos": "N",
-      "spoken": true,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1572",
-      "fi": "kaataa",
-      "en": "to knock over; to fell (a tree); to pour",
-      "pos": "V1",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1573",
-      "fi": "noi",
-      "en": "those (spoken)",
-      "pos": "PR",
-      "spoken": true,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1574",
-      "fi": "nuo",
-      "en": "those",
-      "pos": "PR",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1575",
-      "fi": "kaatua",
-      "en": "to fall over; to topple",
-      "pos": "V1",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1576",
-      "fi": "polttopuu",
-      "en": "firewood",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1577",
-      "fi": "pyytää",
-      "en": "to ask; to request; to catch (fish)",
-      "pos": "V1",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1578",
-      "fi": "lämmittää",
-      "en": "to heat; to warm up",
-      "pos": "V1",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s73"
-    },
-    {
-      "id": "e1579",
-      "fi": "kotiinlähtö",
-      "en": "departure for home",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s74"
-    },
-    {
-      "id": "e1580",
-      "fi": "rantakallio",
-      "en": "rocky shore; shoreline rock",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s74"
-    },
-    {
-      "id": "e1581",
-      "fi": "pitkään",
-      "en": "for a long time",
-      "pos": "AV",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s74"
-    },
-    {
-      "id": "e1582",
-      "fi": "riippumatto",
-      "en": "hammock",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s74"
-    },
-    {
-      "id": "e1583",
-      "fi": "sanaristikko",
-      "en": "crossword puzzle",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s74"
-    },
-    {
       "id": "e1584",
       "fi": "grilli",
       "en": "grill; barbecue",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-main",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s74"
-    },
-    {
-      "id": "e1585",
-      "fi": "tikka",
-      "en": "dart",
       "pos": "N",
       "spoken": false,
       "book": 2,
@@ -23672,32 +26132,6 @@
       "originalSection": "s75"
     },
     {
-      "id": "e1587",
-      "fi": "laudeliina",
-      "en": "sauna bench towel",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-sauna",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s75"
-    },
-    {
-      "id": "e1588",
-      "fi": "pefletti",
-      "en": "sauna seat cover (spoken)",
-      "pos": "N",
-      "spoken": true,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-sauna",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s75"
-    },
-    {
       "id": "e1589",
       "fi": "löyly",
       "en": "sauna steam; steam from water thrown on stones",
@@ -23715,58 +26149,6 @@
       "fi": "sähkösauna",
       "en": "electric sauna",
       "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-sauna",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s75"
-    },
-    {
-      "id": "e1591",
-      "fi": "laude",
-      "en": "sauna bench",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-sauna",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s75"
-    },
-    {
-      "id": "e1592",
-      "fi": "lauteet",
-      "en": "sauna benches",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-sauna",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s75"
-    },
-    {
-      "id": "e1593",
-      "fi": "vihtoa",
-      "en": "to whisk oneself or another with birch twigs (sauna)",
-      "pos": "V1",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-sauna",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s75"
-    },
-    {
-      "id": "e1594",
-      "fi": "vastoa",
-      "en": "to whisk with birch twigs (sauna)",
-      "pos": "V1",
       "spoken": false,
       "book": 2,
       "chapter": "sm2-3",
@@ -23813,19 +26195,6 @@
       "notes": "",
       "placement": "inherited",
       "originalSection": "s75"
-    },
-    {
-      "id": "e1606",
-      "fi": "luonto",
-      "en": "nature",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-nature",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s77"
     },
     {
       "id": "e1607",
@@ -23958,19 +26327,6 @@
       "originalSection": "s77"
     },
     {
-      "id": "e1617",
-      "fi": "pelto",
-      "en": "field (agricultural)",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-nature",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s77"
-    },
-    {
       "id": "e1618",
       "fi": "järvi",
       "en": "lake",
@@ -24034,32 +26390,6 @@
       "notes": "",
       "placement": "inherited",
       "originalSection": "s77"
-    },
-    {
-      "id": "e1623",
-      "fi": "hauki",
-      "en": "pike (fish)",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-nature",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s78"
-    },
-    {
-      "id": "e1624",
-      "fi": "ahven",
-      "en": "perch (fish)",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-nature",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s78"
     },
     {
       "id": "e1625",
@@ -24361,19 +26691,6 @@
       "originalSection": "s80"
     },
     {
-      "id": "e1648",
-      "fi": "hyttynen",
-      "en": "mosquito",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-nature",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s81"
-    },
-    {
       "id": "e1649",
       "fi": "perhonen",
       "en": "butterfly",
@@ -24478,38 +26795,6 @@
       "originalSection": "s82"
     },
     {
-      "id": "e1657",
-      "fi": "kuusi",
-      "en": "spruce tree",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-nature",
-      "notes": "Tree vocabulary: spruce. The numeral six is studied in SM1 Chapter 1.",
-      "placement": "inherited",
-      "originalSection": "s82",
-      "sourcePlacement": "located",
-      "sourcePage": 89,
-      "sourceForm": "kuusi"
-    },
-    {
-      "id": "e1658",
-      "fi": "kuusi",
-      "en": "six",
-      "pos": "NU",
-      "spoken": false,
-      "book": 1,
-      "chapter": "sm1-1",
-      "section": "sm1-c1-numbers",
-      "notes": "Numeral in the SM1 Chapter 1 number list (printed page 15). The tree in SM2 Chapter 3 is a separate meaning.",
-      "placement": "source-corrected",
-      "originalSection": "s82",
-      "sourcePlacement": "located",
-      "sourcePage": 15,
-      "sourceForm": "kuusi"
-    },
-    {
       "id": "e1659",
       "fi": "koivu",
       "en": "birch",
@@ -24588,32 +26873,6 @@
       "originalSection": "s83"
     },
     {
-      "id": "e1665",
-      "fi": "telttailla",
-      "en": "to camp",
-      "pos": "V3",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-rights",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s83"
-    },
-    {
-      "id": "e1666",
-      "fi": "poimia",
-      "en": "to pick (berries, flowers); to gather",
-      "pos": "V1",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-rights",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s83"
-    },
-    {
       "id": "e1667",
       "fi": "häiritä",
       "en": "to disturb; to interrupt",
@@ -24627,59 +26886,20 @@
       "originalSection": "s83"
     },
     {
-      "id": "e1668",
-      "fi": "ilman",
-      "en": "without (postposition); without (preposition)",
-      "pos": "PO+PE",
+      "id": "e1658",
+      "fi": "kuusi",
+      "en": "six",
+      "pos": "NU",
       "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-rights",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s83",
-      "sourceEntryIds": [
-        "e1668",
-        "e1669"
-      ],
-      "senses": [
-        {
-          "fi": "ilman",
-          "pos": "PO",
-          "en": "without"
-        },
-        {
-          "fi": "ilman",
-          "pos": "PE",
-          "en": "without"
-        }
-      ]
-    },
-    {
-      "id": "e1670",
-      "fi": "jokainen",
-      "en": "each; everyone; every",
-      "pos": "PR",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-rights",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s83"
-    },
-    {
-      "id": "e1671",
-      "fi": "lupa",
-      "en": "permission; permit",
-      "pos": "N",
-      "spoken": false,
-      "book": 2,
-      "chapter": "sm2-3",
-      "section": "sm2-c3-rights",
-      "notes": "",
-      "placement": "inherited",
-      "originalSection": "s83"
+      "book": 1,
+      "chapter": "sm1-1",
+      "section": "sm1-c1-numbers",
+      "notes": "Numeral in the SM1 Chapter 1 number list (printed page 15). The tree in SM2 Chapter 3 is a separate meaning.",
+      "placement": "source-corrected",
+      "originalSection": "s82",
+      "sourcePlacement": "located",
+      "sourcePage": 15,
+      "sourceForm": "kuusi"
     },
     {
       "id": "e1187",
@@ -34478,7 +36698,7 @@
       "sourcePlacement": "located"
     }
   ],
-  "sourceNotes": "Topics follow chapter order and consolidate the books’ vocabulary sections. All 2,358 entries belong to a chapter and topic after duplicate headwords were consolidated. The 259 previously unplaced entries were searched against both scanned textbooks using Finnish OCR and relevant pages were inspected. Source information distinguishes located wording, related or inflected book forms, and thematic placement where the supplied wording was not located. Thematic placement is not a claim that the word appears on a specific book page. Original definitions are retained; translations have not been exhaustively checked.",
+  "sourceNotes": "Topics follow chapter order and consolidate the books’ vocabulary sections. All entries belong to a chapter and topic. SM2 Chapter 3 printed vocabulary lists were rechecked against pages 84–90; phrases and paired forms are kept together, and shared list words use one chapter card. The 259 previously unplaced entries were searched against both scanned textbooks using Finnish OCR and relevant pages were inspected. Source information distinguishes located wording, related or inflected book forms, and thematic placement where the supplied wording was not located. Thematic placement is not a claim that the word appears on a specific book page. Original definitions are retained; translations have not been exhaustively checked.",
   "categoryRevision": 5,
   "sectionBookMap": {
     "extra-language": {
@@ -46615,7 +48835,14 @@
     "e1669": "e1668",
     "e1840": "e1839",
     "e1841": "e1839",
-    "e1969": "e1968"
+    "e1969": "e1968",
+    "e1538": "e1537",
+    "e1576": "e1553",
+    "e1566": "e1565",
+    "e1574": "e1573",
+    "e1588": "e1587",
+    "e1592": "e1591",
+    "e1594": "e1593"
   },
   "legacyProgressKeys": {
     "e0001": [
@@ -51181,7 +53408,8 @@
       "vihdoin|AV|finally; at last"
     ],
     "e1537": [
-      "työjuttu|N|work thing; work matter (spoken)"
+      "työjuttu|N|work thing; work matter (spoken)",
+      "työasia|N|work matter; work-related thing"
     ],
     "e1538": [
       "työasia|N|work matter; work-related thing"
@@ -51229,7 +53457,8 @@
       "olla paikalla|PH|to be present; to be at the site"
     ],
     "e1553": [
-      "hakata|V4|to chop; to strike; to hammer"
+      "hakata|V4|to chop; to strike; to hammer",
+      "polttopuu|N|firewood"
     ],
     "e1554": [
       "vihta|N|birch whisk used in sauna"
@@ -51265,7 +53494,8 @@
       "tarjeta|V6|to be warm enough; to manage in the cold"
     ],
     "e1565": [
-      "valvoa|V1|to stay awake; to watch over"
+      "valvoa|V1|to stay awake; to watch over",
+      "myöhään|AV|late"
     ],
     "e1566": [
       "myöhään|AV|late"
@@ -51289,7 +53519,8 @@
       "kaataa|V1|to knock over; to fell (a tree); to pour"
     ],
     "e1573": [
-      "noi|PR|those (spoken)"
+      "noi|PR|those (spoken)",
+      "nuo|PR|those"
     ],
     "e1574": [
       "nuo|PR|those"
@@ -51373,7 +53604,8 @@
       "lämpömittari|N|thermometer"
     ],
     "e1587": [
-      "laudeliina|N|sauna bench towel"
+      "laudeliina|N|sauna bench towel",
+      "pefletti|N|sauna seat cover (spoken)"
     ],
     "e1588": [
       "pefletti|N|sauna seat cover (spoken)"
@@ -51385,13 +53617,15 @@
       "sähkösauna|N|electric sauna"
     ],
     "e1591": [
-      "laude|N|sauna bench"
+      "laude|N|sauna bench",
+      "lauteet|N|sauna benches"
     ],
     "e1592": [
       "lauteet|N|sauna benches"
     ],
     "e1593": [
-      "vihtoa|V1|to whisk oneself or another with birch twigs (sauna)"
+      "vihtoa|V1|to whisk oneself or another with birch twigs (sauna)",
+      "vastoa|V1|to whisk with birch twigs (sauna)"
     ],
     "e1594": [
       "vastoa|V1|to whisk with birch twigs (sauna)"
@@ -51593,7 +53827,8 @@
     ],
     "e1668": [
       "ilman|PO|without",
-      "ilman|PE|without"
+      "ilman|PE|without",
+      "ilman|PO+PE|without (postposition); without (preposition)"
     ],
     "e1670": [
       "jokainen|PR|each; everyone; every"
@@ -53720,5 +55955,6 @@
       "toimittaa|V1|to deliver; to supply"
     ]
   },
-  "deduplicationRevision": 1
+  "deduplicationRevision": 1,
+  "vocabularyRevision": 2
 }

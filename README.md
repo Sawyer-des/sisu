@@ -70,3 +70,5 @@ Within a study session, the sidebar, header, page content container and study re
 Appearance and navigation: coordinated light/dark palettes, responsive layouts down to 320px, visible keyboard focus, account-aware home messaging, a home logo link, and account-menu links to progress and settings. Empty search results include recovery actions.
 
 Unfinished signed-in sessions save automatically to the account, with synchronous per-account device recovery for interrupted saves. Overview and Practice list In progress sets. Reopening an active session restores its fixed deck, position, answers and matching board. Browse-only sessions save their place without changing recall progress. App update notices are dismissible and are deferred during active study.
+
+SM2 Chapter 3 vocabulary correction: printed phrases and paired alternatives remain one card; vocabulary-list omissions are restored in source order. Entries shared by two vocabulary sections have multiple topic memberships and one chapter card. Old IDs/progress keys resolve to combined cards. Grammar-example lists and new running-text vocabulary are excluded.
